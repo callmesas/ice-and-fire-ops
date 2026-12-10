@@ -4,6 +4,8 @@ A home lab attack-and-detect series: run a real attack from Kali against [GOAD](
 
 Built on top of a Proxmox homelab — see [proxmox-purple-team-lab](https://github.com/callmesas/proxmox-purple-team-lab) for the full build.
 
+Written together with Claude — commands, triage steps, and write-ups worked through collaboratively, not auto-generated end to end.
+
 ## Episodes
 
 1. [Password spraying](episode-1-password-spraying.md)

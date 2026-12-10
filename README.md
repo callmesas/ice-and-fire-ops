@@ -2,15 +2,15 @@
 
 A home lab attack-and-detect series: run a real attack from Kali against [GOAD](https://github.com/Orange-Cyberdefense/GOAD) (Game of Active Directory), then switch hats and triage it cold from the defender's seat in Security Onion, like a ticket just landed.
 
-Built on top of a Proxmox homelab — see [proxmox-purple-team-lab](https://github.com/callmesas/proxmox-purple-team-lab) for the full build.
+Built on top of a Proxmox homelab, see [proxmox-purple-team-lab](https://github.com/callmesas/proxmox-purple-team-lab) for the full build.
 
-Written together with Claude — commands, triage steps, and write-ups worked through collaboratively, not auto-generated end to end.
+Written together with Claude: commands, triage steps, and write-ups worked through collaboratively, not auto-generated end to end.
 
 ## Episodes
 
 1. [Password spraying](episode-1-password-spraying.md)
-2. AS-REP roasting — coming soon
-3. Kerberoasting — coming soon
-4. NTLM relay / poisoning (LLMNR/NBT-NS) — coming soon
-5. ACL abuse chain — coming soon
-6. Cross-domain/forest trust abuse — coming soon
+2. AS-REP roasting (coming soon)
+3. Kerberoasting (coming soon)
+4. NTLM relay / poisoning (LLMNR/NBT-NS) (coming soon)
+5. ACL abuse chain (coming soon)
+6. Cross-domain/forest trust abuse (coming soon)

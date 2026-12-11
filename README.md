@@ -9,7 +9,7 @@ Written together with Claude: commands, triage steps, and write-ups worked throu
 ## Episodes
 
 1. [Password spraying](episode-1-password-spraying.md)
-2. AS-REP roasting (coming soon)
+2. [AS-REP roasting](episode-2-asrep-roasting.md)
 3. Kerberoasting (coming soon)
 4. NTLM relay / poisoning (LLMNR/NBT-NS) (coming soon)
 5. ACL abuse chain (coming soon)
